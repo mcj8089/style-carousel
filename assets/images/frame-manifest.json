@@ -1,0 +1,33 @@
+{
+  "dir": "assets/images/frames/",
+  "canvas": 128,
+  "baseline": 16,
+  "_comment": "Style Carousel 唯一资产登记表。换装品类为静态分层，无角色骨骼动作帧（characters 为空）；服装图层与缩略图来自参考仓库自带图集切片，登记在 wardrobe；唯一逐帧序列是 fx.sparkle（4 帧 once，播完销毁）。本次 0 次生图。",
+  "category": "dress-up-static-layers",
+  "characters": {},
+  "wardrobe": {
+    "sourceCanvas": [768, 1024],
+    "layerDir": "assets/images/layers/",
+    "thumbDir": "assets/images/thumbs/",
+    "defaultLook": ["Bodies/1", "Hair/1", "Lips/1", "Eyes/1", "Eyebrows/12"],
+    "categories": {
+      "Bodies": 7,
+      "Hair": 65,
+      "Dresses": 19,
+      "Top": 45,
+      "Skirt": 40,
+      "Trousers": 10,
+      "Shoes": 3,
+      "Eyebrows": 12,
+      "Eyes": 30,
+      "Lips": 30,
+      "Glasses": 5,
+      "Hand": 7
+    },
+    "thumbCount": 266
+  },
+  "fx": {
+    "sparkle": { "frames": 4, "fps": 18, "type": "once", "next": null }
+  },
+  "transitions": {}
+}

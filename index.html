@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+<title>Style Carousel — Free Dress Up & Makeover Game | pipygames.com</title>
+<meta name="description" content="Style Carousel is a free browser dress-up game with 266 mix-and-match items across 11 categories, a kinetic outfit rail, makeover layers, 24 themed styling challenges, cartoon sound effects and an upbeat original soundtrack. Play instantly on desktop and mobile." />
+<meta name="keywords" content="dress up game, makeover game, fashion stylist, outfit mixer, girls game, free browser game, no download games, pipygames" />
+<meta name="theme-color" content="#3a1030" />
+<meta name="author" content="Pipy Games" />
+<link rel="canonical" href="https://pipygames.com/games/style-carousel/" />
+<link rel="icon" href="poster.jpg" type="image/jpeg" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="pipygames.com" />
+<meta property="og:title" content="Style Carousel — Dress Up, Mix & Match 266 Looks" />
+<meta property="og:description" content="Swipe the kinetic outfit rail, layer makeup, hair and clothes, then submit your look across 24 themed styling challenges — with a cheerful soundtrack and crunchy cartoon sound effects." />
+<meta property="og:url" content="https://pipygames.com/games/style-carousel/" />
+<meta property="og:image" content="https://pipygames.com/games/style-carousel/poster.jpg" />
+<meta property="og:image:secure_url" content="https://pipygames.com/games/style-carousel/poster.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="800" />
+<meta property="og:image:height" content="450" />
+<meta property="og:locale" content="en_US" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Style Carousel — Free Dress Up Game" />
+<meta name="twitter:description" content="266 items, a kinetic outfit rail, 24 themed challenges and an upbeat soundtrack. Play free in your browser." />
+<meta name="twitter:image" content="https://pipygames.com/games/style-carousel/poster.jpg" />
+
+<link rel="stylesheet" href="styles.css" />
+
+<!-- 站方 SDK 必须在模块入口之前；defer 避免外网阻塞 HTML 解析 -->
+<script defer src="https://pipygames.com/sdk/pipysdk.min.js" data-app-id="style-carousel"></script>
+
+<script type="importmap">
+{
+  "imports": {
+    "config/": "./config/",
+    "core/": "./src/core/",
+    "art/": "./src/art/",
+    "game/": "./src/game/",
+    "ui/": "./src/ui/"
+  }
+}
+</script>
+</head>
+<body>
+<div id="stage">
+  <div id="game-root"></div>
+  <div id="ui-root"></div>
+</div>
+<div id="boot" class="boot">
+  <div class="boot__inner">
+    <div class="boot__mark">pipygames<span>.com</span></div>
+    <div class="boot__ring" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="boot__bar"><em id="boot-fill"></em></div>
+    <div class="boot__tip" id="boot-tip">Loading…</div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

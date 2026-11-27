@@ -1,0 +1,33 @@
+Style Carousel — Game Info (English)
+=====================================
+
+Title:
+Style Carousel — Dress Up & Makeover Stylist
+
+Category:
+Casual (Dress Up · Fashion · Makeover · 2D · Single-player · Browser · Free)
+
+TAGS:
+Casual, Dress Up, Fashion, Makeover, Stylist, 2D, Single-player, Level-Based, Girl Game, Browser Game, HTML5, Free-to-Play, No Download, Desktop and Mobile, Mouse Controls, Touch Controls
+
+Short Description:
+Style Carousel is a dress-up and makeover game built around a kinetic outfit rail. Eleven categories hold 266 mix-and-match items — hair, dresses, tops, skirts, trousers, shoes, skin tones, brows, eyes, lips and glasses — each drawn as a transparent layer that stacks on a 768×1024 model. Build a look in seconds, layer makeup and hair, then take a photo or enter one of 24 themed styling challenges and match up to three style keys for a score and up to three stars. Free in your browser.
+
+How to Play:
+The screen is split two ways. On the left and center, your model stands on a studio backdrop. On the right, a vertical icon rail picks the category: hair, dress, top, skirt, trousers, shoes, skin, brows, eyes, lips, glasses. Press left or right arrows on the rail to switch categories.
+
+The outfit rail itself is a horizontal strip under the model. Drag with mouse or finger, or roll the wheel. The rail carries real momentum — inertia time constant 325 milliseconds, half-cell snapping at 500 milliseconds — and settles on the nearest item like a physical carousel. Five items are visible at once.
+
+Tap an item and it applies instantly. Dresses replace tops, skirts and trousers automatically, so outfits never clash. Skin tone, brows, eyes, lips and glasses layer on top of the base model. Equipping anything triggers a four-frame animated sparkle light effect.
+
+Twenty-four themed challenges. Each challenge names one to three style keys drawn from twelve: floral, vintage, pastel, sporty, glam, boho, minimal, retro, romantic, street, evening, coastal. Early boards ask for one key. The middle tier asks for two. The final tier asks for three, with the pass threshold climbing from 58 to 84.
+
+Scoring is transparent. Base score is 30. Each matched style key adds 22. A full look (at least one item in each major slot) adds 10. A small random bonus of 6 rounds it out. Star 2 at 78, star 3 at 92. Stars pay 12 coins each, and each star adds an 8-coin bonus.
+
+Coins unlock locked items at 20 coins a pop. You start with 90. Optional rewarded ads add retries, more chances, and double gem payouts.
+
+Take a photo any time: the camera flash fires and the finished look saves as a PNG. Share it through a panel wired to Facebook, X, Reddit, Discord, WhatsApp, Telegram, LinkedIn, YouTube, TikTok and Instagram.
+
+The soundtrack is a seamless upbeat marimba loop with short cartoon sound effects for every tap, equip, camera, unlock, win and share. A top-bar toggle turns music and SFX up or down.
+
+Progress saves locally. Free, no install, no account. Pick a category. Drag the rail. Take the shot.
